@@ -1,0 +1,45 @@
+Variation
+Local chess review
+
+DESKTOP
+Keep Variation Desktop.pyw and Variation.html in the same folder.
+Double-click Variation Desktop.pyw to open the app in your default browser.
+The launcher uses Python 3 and serves the app on your device at
+http://127.0.0.1:18743/. You can bookmark this address.
+
+PORTABLE APP
+You can also open Variation.html directly in a browser that supports
+WebAssembly, web workers and IndexedDB. The engine, chess pieces and sample
+review are inside the file. On mobile, use a browser that can run local HTML.
+Some file preview apps only display the document.
+
+IMPORT
+Use Import game to open a PGN, paste moves, or select a public game by
+Chess.com or Lichess username. Only username lookups need the internet.
+Use Older games to continue through the account's history. Follow the
+desktop launch instructions if a provider blocks direct browser requests.
+
+On desktop, Find local PGNs checks Downloads, Documents and Desktop and
+their first two levels of subfolders. Browse a folder searches the folder
+you choose. The portable version asks you to choose the folder it can read.
+
+REVIEW AND PRACTICE
+Click a move or the evaluation chart to jump to that position. Use the arrow
+keys to step, Home and End to jump, and F to flip. The play control advances
+through the game automatically. Retry position lets you select a piece and
+a legal destination and compares your choice with Stockfish's best move.
+
+ANALYSIS AND STORAGE
+Stockfish 17.1 Lite analyzes each position at depth 13. The evaluation and
+engine line use White's perspective. A positive score favors White, and M
+indicates forced mate. Move labels are estimates based on the engine's top
+move and the change in estimated winning chances.
+
+Analysis saves automatically as it runs. Reopen a game from Library to
+continue at your last position. Finished positions reuse their saved results.
+Use the same browser profile and launch method to access the same library.
+Clearing the app's browser data also removes its saved reviews.
+
+The app has no account, subscription, or review quota. Public game providers
+may rate-limit imports. Third-party software credits are in the accompanying
+notices file.
